@@ -15,3 +15,7 @@ Repository = "https://github.com/SuperInstance/cocapn-training"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/training"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
